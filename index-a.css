@@ -218,3 +218,19 @@ nav.gnav a:hover{color:var(--teal);}
   .faq-item summary{gap:12px;padding:19px 0;font-size:15.5px;}
   .faq-item p{padding-left:0;font-size:14px;}
 }
+
+/* Founder message */
+.founder-message{padding:84px 0 10px;}
+.founder-in{display:grid;grid-template-columns:minmax(300px,.82fr) 1.18fr;gap:52px;align-items:center;}
+.founder-photo{border-radius:22px;overflow:hidden;border:1px solid rgba(255,255,255,.12);background:#f5f3ee;aspect-ratio:4/5;}
+.founder-photo img{width:100%;height:100%;display:block;object-fit:cover;object-position:center 20%;}
+.founder-copy h2{font-weight:900;font-size:clamp(28px,4.4vw,42px);line-height:1.35;margin:15px 0 20px;}
+.founder-copy p{color:#AEB8C6;font-size:15.5px;line-height:1.95;margin:0;}
+.founder-copy .founder-name{color:#fff;font-weight:900;margin:26px 0 24px;}
+@media (max-width:860px){
+  .founder-message{padding:64px 0 6px;}
+  .founder-in{grid-template-columns:1fr;gap:28px;}
+  .founder-photo{aspect-ratio:4/3;}
+  .founder-copy h2{font-size:28px;}
+  .founder-copy p{font-size:14.5px;}
+}
